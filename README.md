@@ -4,11 +4,11 @@ A complete, mobile-first website proposal for **Momokoro Academy / Momokoro Comp
 
 Built by [Thomas Hondo Chacha](https://www.thomashondochacha.co.ke) as an unsolicited proposal. There is no invoice and no content in this site that has not come from the school profile supplied for the presentation.
 
-## Live preview
+## Live site
 
 https://momokoro-academy.vercel.app/
 
-Print-ready overview: `https://momokoro-academy.vercel.app/momokoro-proposal.pdf`
+Print-ready school overview: `https://momokoro-academy.vercel.app/momokoro-school-overview.pdf`
 
 ## Run locally
 
