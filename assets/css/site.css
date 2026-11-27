@@ -213,6 +213,11 @@ input:focus, select:focus, textarea:focus { border-color: var(--teal); outline: 
 .phone-actions { display: flex; flex-wrap: wrap; gap: .6rem; margin: 1.5rem 0; }
 .phone-actions .btn { min-height: 44px; padding: .6rem .9rem; font-size: .82rem; }
 @media (max-width: 980px) {
+  .menu-toggle { display: block; margin-left: auto; }
+  .site-nav { position: fixed; top: var(--header-h); left: 0; right: 0; bottom: 0; display: none; flex-direction: column; align-items: stretch; gap: 0; margin: 0; padding: 1.2rem 1.25rem 4rem; background: var(--navy); color: #fff; overflow-y: auto; }
+  body.nav-open .site-nav { display: flex; }
+  .site-nav > a:not(.nav-wa) { color: #fff; padding: .9rem 0; border-bottom: 1px solid rgba(255,255,255,.14); font-size: 1.05rem; }
+  .nav-wa { margin-top: 1.2rem; justify-content: center; }
   .results-bar__grid { grid-template-columns: repeat(3, 1fr); }
   .quick-links__grid { grid-template-columns: 1fr; }
   .quick-links__grid > a { border-right: 0; border-bottom: 1px solid var(--line); }
