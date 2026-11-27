@@ -91,7 +91,7 @@ function footer() {
     '  <div><a class="footer-brand" href="/">' + site.name + '</a><p>' + site.motto2 + '</p><p class="footer__note">Established ' + site.founded + ' · ' + site.students + ' · Day & Boarding · Isebania, Migori County.</p></div>',
     '  <div><h2 class="footer__title">Explore</h2>' + links + '</div>',
     '  <div><h2 class="footer__title">Find us</h2><p>' + site.address + '</p><p>' + site.postal + '</p><p>GPS ' + site.gps + '</p><a href="' + site.mapLink + '" target="_blank" rel="noopener noreferrer">Open in Google Maps ' + icon('arrow', 'icon icon--inline') + '</a></div>',
-    '  <div><h2 class="footer__title">Contact</h2>' + phones + '<a href="mailto:' + site.email + '">' + site.email + '</a><a href="' + site.facebookPage + '" target="_blank" rel="noopener noreferrer">Facebook page ' + icon('arrow', 'icon icon--inline') + '</a><a href="/momokoro-school-overview.pdf" target="_blank" rel="noopener noreferrer">Download school overview PDF ' + icon('arrow', 'icon icon--inline') + '</a></div>',
+    '  <div><h2 class="footer__title">Contact</h2>' + phones + '<a href="mailto:' + site.email + '">' + site.email + '</a><a href="' + site.facebookPage + '" target="_blank" rel="noopener noreferrer">Facebook page ' + icon('arrow', 'icon icon--inline') + '</a><a href="/admissions-careers.html">Admissions & careers ' + icon('arrow', 'icon icon--inline') + '</a></div>',
     '</div><div class="container footer__bottom">',
     '  <p>&copy; <span data-year>2026</span> ' + site.name + '. All rights reserved.</p>',
     '  <p class="footer__credit">Designed and developed by <a href="https://www.thomashondochacha.co.ke" target="_blank" rel="noopener noreferrer">Thomas Hondo Chacha</a></p>',

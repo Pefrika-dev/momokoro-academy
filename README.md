@@ -1,14 +1,12 @@
-# Momokoro Academy — website proposal
+# Momokoro Academy — website
 
-A complete, mobile-first website proposal for **Momokoro Academy / Momokoro Comprehensive School**, Isebania, Kuria West, Migori County, Kenya.
+A complete, mobile-first website for **Momokoro Academy / Momokoro Comprehensive School**, Isebania, Kuria West, Migori County, Kenya.
 
-Built by [Thomas Hondo Chacha](https://www.thomashondochacha.co.ke) as an unsolicited proposal. There is no invoice and no content in this site that has not come from the school profile supplied for the presentation.
+Built by [Thomas Hondo Chacha](https://www.thomashondochacha.co.ke) as an unsolicited concept. There is no invoice and no content in this site that has not come from the school profile supplied.
 
 ## Live site
 
 https://momokoro-academy.vercel.app/
-
-Print-ready school overview: `https://momokoro-academy.vercel.app/momokoro-school-overview.pdf`
 
 ## Run locally
 

@@ -1,6 +1,6 @@
 # Photograph sources
 
-No photographs are currently embedded in this proposal. The site uses typography, line icons, initials for leadership profiles and a map instead of images so that no stock, generated or unrelated school photographs are presented as Momokoro Academy.
+No photographs are currently embedded in this website. The site uses typography, line icons, initials for leadership profiles and a map instead of images so that no stock, generated or unrelated school photographs are presented as Momokoro Academy.
 
 When the school provides photographs, record each one here before publishing:
 

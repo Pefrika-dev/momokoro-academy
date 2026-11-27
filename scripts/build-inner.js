@@ -69,7 +69,7 @@ const academics = [
   '  <article class="step-card"><span>2022</span><h3>13th nationally</h3><p>KCPE ranking with a 395.1 mean score.</p></article>',
   '  <article class="step-card"><span>2022</span><h3>26 above 400</h3><p>Candidates scored over 400 marks; top score 429.</p></article>',
   '  <article class="step-card"><span>2023</span><h3>2nd in Migori</h3><p>KCPE ranking with a 385 mean mark.</p></article>',
-  '</div><p class="footer__note">These highlights are from the school profile supplied for this proposal. Official results documents can be linked here once provided.</p></div></section>',
+  '</div><p class="footer__note">These highlights are from the school profile supplied. Official results documents can be linked here once provided.</p></div></section>',
   ctaBand(),
 ].join('\n');
 
@@ -122,7 +122,7 @@ const admissions = [
   '    <button class="btn btn--primary" type="submit">Send enquiry on WhatsApp ' + icon('arrow', 'icon icon--inline') + '</button>',
   '    <p class="form-status" role="status" aria-live="polite"></p>',
   '  </form></div></div></section>',
-  '<section class="section"><div class="container split"><div><p class="eyebrow">Careers</p><h2>Teacher recruitment notices</h2><p class="lead">The school shares teacher recruitment notices here when they are officially released.</p><p>There is no open position published on this proposal. To ask about future vacancies or to send an expression of interest, use the email or WhatsApp below.</p><p class="detail-row">' + icon('briefcase') + '<span><a href="mailto:' + site.email + '?subject=Expression%20of%20interest">Email an expression of interest</a></span></p></div><div class="notice-board"><h3>Vacancy notice board</h3><p class="notice-board__empty">No current opening published.</p><p class="footer__note">Official vacancies, application deadlines and required documents will be shown here when supplied by the school.</p><a class="btn btn--primary" href="' + wa(site.phones[2], 'Hello Momokoro Academy, I would like to ask about teaching vacancies.') + '" target="_blank" rel="noopener noreferrer">Ask about vacancies ' + icon('arrow', 'icon icon--inline') + '</a></div></div></section>',
+  '<section class="section"><div class="container split"><div><p class="eyebrow">Careers</p><h2>Teacher recruitment notices</h2><p class="lead">The school shares teacher recruitment notices here when they are officially released.</p><p>There is no open position published at present. To ask about future vacancies or to send an expression of interest, use the email or WhatsApp below.</p><p class="detail-row">' + icon('briefcase') + '<span><a href="mailto:' + site.email + '?subject=Expression%20of%20interest">Email an expression of interest</a></span></p></div><div class="notice-board"><h3>Vacancy notice board</h3><p class="notice-board__empty">No current opening published.</p><p class="footer__note">Official vacancies, application deadlines and required documents will be shown here when supplied by the school.</p><a class="btn btn--primary" href="' + wa(site.phones[2], 'Hello Momokoro Academy, I would like to ask about teaching vacancies.') + '" target="_blank" rel="noopener noreferrer">Ask about vacancies ' + icon('arrow', 'icon icon--inline') + '</a></div></div></section>',
   ctaBand(),
 ].join('\n');
 
