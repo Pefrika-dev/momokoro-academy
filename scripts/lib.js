@@ -14,7 +14,7 @@ const site = {
     '+254 724 826 539',
     '+254 728 428 598',
   ],
-  email: 'joelwambura36@gmail.com',
+  email: 'info@momokoroacademy.sc.ke',
   address: 'Isebania Town, Bukira West Location, Kehancha Division, Kuria West Constituency, Migori County, Kenya',
   postal: 'P.O. Box 52, Isebania',
   gps: '-1.236446, 34.479456',
@@ -61,6 +61,15 @@ const iconPaths = {
 function icon(name, className) {
   const cls = className || 'icon';
   return '<svg class="' + cls + '" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + (iconPaths[name] || '') + '</svg>';
+}
+
+function topbar() {
+  return [
+    '<div class="topbar"><div class="container topbar__inner">',
+    '  <a class="topbar__item" href="tel:' + num(site.phones[0]) + '">' + icon('phone') + '<span>' + site.phones[0] + '</span></a>',
+    '  <a class="topbar__item" href="mailto:' + site.email + '">' + icon('mail') + '<span>' + site.email + '</span></a>',
+    '</div></div>',
+  ].join('\n');
 }
 
 function header() {
@@ -111,6 +120,7 @@ function page(title, description, body) {
     '  <link rel="stylesheet" href="/assets/css/site.css">',
     '  <script src="/assets/js/site.js" defer></script>',
     '</head><body>',
+    topbar(),
     header(),
     '<main id="main">' + body + '</main>',
     footer(),
