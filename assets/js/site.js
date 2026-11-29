@@ -49,7 +49,7 @@ document.addEventListener('DOMContentLoaded', function () {
         if (value) lines.push(label + ': ' + value);
       });
       if (!lines.length) return;
-      const message = 'Hello Arcbridge School,\n\n' + lines.join('\n');
+      const message = 'Hello Momokoro Academy,\n\n' + lines.join('\n');
       const status = form.querySelector('.form-status');
       if (status) status.textContent = 'Opening WhatsApp with your message ready to send…';
       window.open('https://wa.me/' + number + '?text=' + encodeURIComponent(message), '_blank', 'noopener');
